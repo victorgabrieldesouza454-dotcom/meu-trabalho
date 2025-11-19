@@ -1,0 +1,307 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: black;
+    color: white;
+}
+header{
+    width: 100vw;
+    height: 20vh;
+    display: flex;
+    justify-content: space-around;
+    padding: 10px;
+    align-items: center;
+}
+header img{
+    height: 10vh;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    align-items: center;
+}
+
+header nav ul li {
+    cursor: pointer;
+    transition: 0.3s;
+    color: #5900ff;
+}
+
+header nav ul li:hover {
+    color: #fff;
+    transform: scale(1.05);
+}
+
+header button{
+    background-color: rgb(78, 0, 151);
+    border-radius: 30px;
+    color: black;
+    font-size: 15px;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}   
+.topo{
+    padding: 60px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.topo img{
+    height: 15rem;
+}
+
+.texto-botao{
+    width: 50vw;
+    padding: 20px;
+}
+
+.texto-botao p{
+    margin-top: 10px;
+}
+.texto-botao h1{
+    text-transform: uppercase;
+}
+.texto-botao button{
+    margin-top: 15px;
+    width: 8rem;
+    height: 2.5rem;
+    background-color: rgb(55, 3, 197);
+    border-radius: 10px;
+    color: black;
+}
+.meio{
+    margin-top: 10px;
+    width: 100vw;
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.meio h1 span{
+    color: rgb(42, 2, 138);
+}
+.conteiner{
+    margin-top: 4rem;
+    width: 100vw;
+    height: 40vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.conteudo-conteiner1,.conteudo-conteiner2,.conteudo-conteiner3{
+    width: 30vw;
+    height: 40vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 30px;
+}
+
+.conteudo-conteiner1 i,.conteudo-conteiner2 i,.conteudo-conteiner3 i{
+    color: rgb(76, 0, 255);
+    font-size: 70px;
+    margin-bottom: 10px;
+}
+
+.conteudo-conteiner1:hover,.conteudo-conteiner2:hover,.conteudo-conteiner3:hover{
+    transform: scale(1.05);
+    transition: transform 0.45s;
+    box-shadow: 0 0 20px #4100aa78;
+}
+
+.meio-quemsou{
+    width: 100vw;
+    height: 50vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 40px;
+    gap: 30px;
+}
+
+.meio-quemsou img{
+    height: 30vh;
+}
+
+.meio-quemsou h1{
+    margin-bottom: 30px;
+}
+
+.meio-quemsou h1 span{
+    color: rgb(54, 0, 153);
+}
+
+.meio-quemsou p{
+    margin-top: 15px;
+    text-align: justify;
+}
+
+section.portfolio {
+    padding: 80px 4%;
+    box-shadow: 0 0 40px 10px #26008d1d;
+}
+
+section.portfolio .flex {
+    display: flex;
+    justify-content: space-around;
+    gap: 40px;
+    flex-wrap: wrap; 
+}
+
+.img-port {
+    width: 360px;
+    height: 460px;
+    background-size: cover; 
+    border-radius: 40px;
+    background-position: 100% 0%; 
+    position: relative;
+    cursor: pointer;
+    transition: background-position 8s, transform .3s, box-shadow .3s;
+}
+
+.img-port:hover {
+    background-position: 100% 100%;
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #3f00eba8;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #000000b8;
+    border-radius: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: 600;
+    color: #fff;
+    opacity: 0;
+    transition: 0.5s;
+}
+
+.overlay:hover {
+    opacity: 1;
+}
+
+/* Responsivo */
+@media screen and (max-width: 1020px) {
+    .img-port {
+        width: 100%;
+        max-width: 360px;
+        margin: 0 auto;
+    }
+    
+    section.portfolio .flex {
+        gap: 60px;
+        justify-content: center;
+    }
+}
+
+.fala-comigo{
+    margin-top: 20px;
+}
+.fala-comigo form {
+    max-width: 600px;
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.fala-comigo input,
+.fala-comigo textarea {
+    width: 100%;
+    padding: 15px 18px;
+    background-color: #29005f;
+    border: none;
+    border-radius: 10px;
+    color: #fdfdff;
+}
+
+textarea {
+    resize: none;
+    height: 100px;
+}
+
+form input{
+    height: 50px;
+}
+
+form{
+    width: 50vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.botao-enviar input{
+    width: 8rem;
+    height: 2.5rem;
+    background-color: rgb(73, 0, 190);
+    border-radius: 10px;
+    color: rgb(0, 0, 0);
+    font-size: 14px;
+}
+
+button:hover,
+form .botao-enviar input:hover {
+    box-shadow: 0px 0px 8px #3c00aa;
+    transform: scale(1.05);
+}
+
+footer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    margin: 10px;
+}
+.redes{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 15px;
+
+}
+.redes a i{
+    background: transparent;
+    color: black;
+    font-size: 20px;
+}
+.redes a button{
+    background-color: rgb(53, 0, 139);
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+.btn-contato button {
+    padding: 10px 40px;
+    font-size: 18px;
+    font-weight: 600    ;
+    background-color: #5601e0;
+    border: 0;
+    border-radius: 30px;
+    transition: 0.2s;
+    width: 150px;
+}
+#mostrar{
+    width: 15vw;
+    background-color: rgb(91, 0, 209);
+    border-radius: 10px;
+    color: black;
+    font-size: 15px;
+}
